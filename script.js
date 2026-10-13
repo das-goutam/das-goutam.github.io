@@ -6,18 +6,30 @@ const navbar = document.querySelector('.navbar');
 const navToggle = document.querySelector('.nav-toggle');
 const navMenu = document.querySelector('.nav-menu');
 
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function setMenuOpen(open) {
+    navMenu.classList.toggle('active', open);
+    navToggle.classList.toggle('active', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
 // Mobile menu toggle
 navToggle.addEventListener('click', () => {
-    navMenu.classList.toggle('active');
-    navToggle.classList.toggle('active');
+    setMenuOpen(!navMenu.classList.contains('active'));
 });
 
 // Close mobile menu when clicking a link
 navMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        navMenu.classList.remove('active');
-        navToggle.classList.remove('active');
-    });
+    link.addEventListener('click', () => setMenuOpen(false));
+});
+
+// Close mobile menu with Escape and return focus to the toggle
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+        setMenuOpen(false);
+        navToggle.focus();
+    }
 });
 
 // Navbar scroll effect
@@ -58,15 +70,16 @@ document.querySelectorAll('.section').forEach(section => {
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
+        const href = this.getAttribute('href');
+        const target = href.length > 1 ? document.getElementById(href.slice(1)) : document.body;
         if (target) {
+            e.preventDefault();
             const navHeight = navbar.offsetHeight;
             const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
             
             window.scrollTo({
                 top: targetPosition,
-                behavior: 'smooth'
+                behavior: reducedMotion.matches ? 'auto' : 'smooth'
             });
         }
     });
