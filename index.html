@@ -110,9 +110,8 @@
                         I am a Post-Doctoral Research Assistant in the
                         <a href="https://networked-control-systems-lab.github.io/" target="_blank" rel="noopener">Networked Control Systems Laboratory</a>
                         of Prof. Takashi Tanaka in the School of Aeronautics and Astronautics at Purdue University.
-                        My work at Purdue extends path integral control to partially observed and adversarial settings,
-                        studies stealthy infiltration and detection in stochastic swarms, and formulates sampling-based
-                        control as a quantum query problem. This work was supported by the DARPA COMPASS program and the
+                        My work at Purdue extends path integral control to partially observed and adversarial settings
+                        and formulates sampling-based control as a quantum query problem. This work was supported by the DARPA COMPASS program and the
                         AFOSR Dynamical Systems and Control Theory program from January to August 2026. Since September 2026,
                         I have worked on a project funded by the Japan Science and Technology Agency (JST) on event-triggered
                         camera control and neuromorphic computing, within which I am developing data-driven upper and lower
@@ -170,12 +169,36 @@
             <h2 class="section-title">News</h2>
             <ul class="news-list">
                 <li>
+                    <span class="news-date">Dec 2026</span>
+                    <p>Ongoing work on a classically verified quantum sampler for constrained model predictive path integral control, with experiments on IBM quantum hardware and a <a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener">demo on GitHub</a>.</p>
+                </li>
+                <li>
+                    <span class="news-date">Nov 2026</span>
+                    <p><em>Model Predictive Path Integral Control as a Quantum Query Problem</em>, with Prof. Takashi Tanaka, was accepted and published as Early Access in the IEEE Control Systems Letters.</p>
+                </li>
+                <li>
+                    <span class="news-date">Nov 2026</span>
+                    <p><em>Distributed Regenerative Resource Allocation with Exact Centralized Optimality</em>, with R. Kumar and N. Yao, was accepted to the IEEE Control Systems Letters.</p>
+                </li>
+                <li>
+                    <span class="news-date">Nov 2026</span>
+                    <p>Started writing a review paper on path integral control with Prof. Takashi Tanaka, covering its history, derivations, state-of-the-art methods, and new directions such as quantum algorithms and encrypted control.</p>
+                </li>
+                <li>
+                    <span class="news-date">Oct 2026</span>
+                    <p>Co-organizing, with Prof. Takashi Tanaka, a tutorial session on quantum algorithms for systems and control proposed for the 2027 American Control Conference.</p>
+                </li>
+                <li>
                     <span class="news-date">Oct 2026</span>
                     <p>Began developing data-driven upper and lower bounds on the rate-distortion function for sequential data such as video, within the JST project on event-triggered camera control and neuromorphic computing.</p>
                 </li>
                 <li>
                     <span class="news-date">Oct 2026</span>
                     <p>Submitted the revised manuscript of <em>Model Predictive Path Integral Control as a Quantum Query Problem</em> to the IEEE Control Systems Letters, with <a href="https://github.com/das-goutam/mppi-quantum-query" target="_blank" rel="noopener">code on GitHub</a>.</p>
+                </li>
+                <li>
+                    <span class="news-date">Sep 2026</span>
+                    <p>Our work on MPPI as a quantum query problem is cited in the Purdue Engineering Gilbreth Fellowship research project <a href="https://engineering.purdue.edu/Engr/Research/GilbrethFellowships/ResearchProposals/2025-26/quantum-acceleration-of-samplingbased-planning-and-control" target="_blank" rel="noopener">Quantum Acceleration of Sampling-Based Planning and Control</a>, mentored by Prof. Takashi Tanaka and Prof. Vaneet Aggarwal.</p>
                 </li>
                 <li>
                     <span class="news-date">Sep 2026</span>
@@ -253,24 +276,31 @@
                             Generating and evaluating sampled trajectories is a major computational cost of
                             sampling-based control. I formulated model predictive path integral control as a quantum
                             query problem and compared its resource requirements with classical Monte Carlo sampling.
-                            A companion study casts the falsification of cyber-physical systems as a quantum query
-                            problem, combining Grover-type search for counterexamples with estimation of rare-event
-                            probabilities using quantum amplitude estimation.
+                            Current work uses amplitude amplification to sample trajectories that satisfy hard
+                            constraints. Every sampled trajectory is verified classically, so hardware noise can waste
+                            samples but cannot admit an infeasible trajectory, and the sampler is tested on IBM quantum
+                            hardware.
                         </p>
                         <div class="project-tags">
                             <span class="tag">Quantum Algorithms</span>
                             <span class="tag">Query Complexity</span>
                             <span class="tag">Amplitude Estimation</span>
+                            <span class="tag">IBM Quantum Hardware</span>
                         </div>
                         <div class="project-status project-status-stack">
                             <p class="status-line">
-                                <em>MPPI: revised manuscript under review at IEEE L-CSS</em>
+                                <em>MPPI: IEEE Control Systems Letters, 2026</em>
                                 <span class="status-links">
                                     <a href="https://arxiv.org/abs/2607.28851" target="_blank" rel="noopener" aria-label="arXiv preprint of the MPPI quantum query paper">arXiv</a>
                                     <a href="https://github.com/das-goutam/mppi-quantum-query" target="_blank" rel="noopener" aria-label="Code for the MPPI quantum query paper">Code</a>
                                 </span>
                             </p>
-                            <p class="status-line"><em>Falsification: manuscript in preparation</em></p>
+                            <p class="status-line">
+                                <em>Verified quantum sampler: manuscript in preparation</em>
+                                <span class="status-links">
+                                    <a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener" aria-label="Demo code for the verified quantum sampler">Demo</a>
+                                </span>
+                            </p>
                         </div>
                     </div>
                 </article>
@@ -278,29 +308,6 @@
                 <article class="project-card">
                     <div class="project-content">
                         <span class="project-num" aria-hidden="true">03</span>
-                        <span class="project-year">2026 – Present</span>
-                        <h3 class="project-title">Stealthy Infiltration and Detection in Stochastic Swarms</h3>
-                        <p class="project-description">
-                            This work studies an attacker that must remain undetected while moving through a stochastic
-                            swarm. I established a first-moment identity linking a Kullback–Leibler divergence constraint
-                            on the attacker-induced trajectory distribution to the expected value of a sequential detector
-                            statistic that accumulates the energy of the innovation sequence, and derived a lower bound on
-                            the time required to traverse a given distance under this constraint.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Cyber-Physical Security</span>
-                            <span class="tag">Information Theory</span>
-                            <span class="tag">Sequential Detection</span>
-                        </div>
-                        <p class="project-status">
-                            <em>In preparation, IEEE L-CSS</em>
-                        </p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-content">
-                        <span class="project-num" aria-hidden="true">04</span>
                         <span class="project-year">2021 – Present</span>
                         <h3 class="project-title">Cooperation in Adversarial Multi-Agent Games</h3>
                         <p class="project-description">
@@ -327,7 +334,7 @@
 
                 <article class="project-card">
                     <div class="project-content">
-                        <span class="project-num" aria-hidden="true">05</span>
+                        <span class="project-num" aria-hidden="true">04</span>
                         <span class="project-year">2026</span>
                         <h3 class="project-title">Game-Theory-Assisted Reinforcement Learning</h3>
                         <p class="project-description">
@@ -353,7 +360,7 @@
 
                 <article class="project-card">
                     <div class="project-content">
-                        <span class="project-num" aria-hidden="true">06</span>
+                        <span class="project-num" aria-hidden="true">05</span>
                         <span class="project-year">2026</span>
                         <h3 class="project-title">Pursuit-Evasion under Visibility Constraints</h3>
                         <p class="project-description">
@@ -385,6 +392,28 @@
 
                 <div class="pub-category">
                     <h3 class="pub-category-title">Published and Accepted</h3>
+
+                    <article class="publication">
+                        <span class="pub-year">2026</span>
+                        <div class="pub-content">
+                            <h4 class="pub-title">Model Predictive Path Integral Control as a Quantum Query Problem</h4>
+                            <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
+                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, 2026 (Early Access)</p>
+                            <p class="pub-links">
+                                <a href="https://arxiv.org/abs/2607.28851" target="_blank" rel="noopener">arXiv</a>
+                                <a href="https://github.com/das-goutam/mppi-quantum-query" target="_blank" rel="noopener">Code</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <span class="pub-year">2026</span>
+                        <div class="pub-content">
+                            <h4 class="pub-title">Distributed Regenerative Resource Allocation with Exact Centralized Optimality</h4>
+                            <p class="pub-authors">R. Kumar, <strong>G. Das</strong>, and N. Yao</p>
+                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, 2026</p>
+                        </div>
+                    </article>
 
                     <article class="publication">
                         <span class="pub-year">2026</span>
@@ -471,19 +500,6 @@
                     <article class="publication">
                         <span class="pub-year">2026</span>
                         <div class="pub-content">
-                            <h4 class="pub-title">Model Predictive Path Integral Control as a Quantum Query Problem</h4>
-                            <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
-                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, with ACC 2027 option (revised manuscript under review)</p>
-                            <p class="pub-links">
-                                <a href="https://arxiv.org/abs/2607.28851" target="_blank" rel="noopener">arXiv</a>
-                                <a href="https://github.com/das-goutam/mppi-quantum-query" target="_blank" rel="noopener">Code</a>
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="publication">
-                        <span class="pub-year">2026</span>
-                        <div class="pub-content">
                             <h4 class="pub-title">Path Integral Control for Partially Observed Systems with Controlled Sensing</h4>
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
                             <p class="pub-venue"><em>American Control Conference (ACC)</em>, 2027 (under review)</p>
@@ -497,15 +513,6 @@
                             <h4 class="pub-title">Security Strategy in Obstacle Tag with Visibility Constraint</h4>
                             <p class="pub-authors">H. Qi, <strong>G. Das</strong>, D. Maity, A. Von Moll, M. Dorothy, and D. Shishika</p>
                             <p class="pub-venue"><em>American Control Conference (ACC)</em>, 2027 (under review)</p>
-                        </div>
-                    </article>
-
-                    <article class="publication">
-                        <span class="pub-year">2026</span>
-                        <div class="pub-content">
-                            <h4 class="pub-title">Distributed Regenerative Resource Allocation with Exact Centralized Optimality</h4>
-                            <p class="pub-authors">R. Kumar, <strong>G. Das</strong>, and N. Yao</p>
-                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em> (under review)</p>
                         </div>
                     </article>
 
@@ -535,18 +542,19 @@
                     <article class="publication">
                         <span class="pub-year">2026</span>
                         <div class="pub-content">
-                            <h4 class="pub-title">KL-Constrained Stealthy Infiltration in Stochastic Swarms with Sequential Drift Detection</h4>
+                            <h4 class="pub-title">Constrained Model Predictive Path Integral Control With a Noisy Quantum Sampler</h4>
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
-                            <p class="pub-venue">Target: <em>IEEE Control Systems Letters</em></p>
+                            <p class="pub-venue">With experiments on IBM quantum hardware</p>
+                            <p class="pub-links"><a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener">Demo</a></p>
                         </div>
                     </article>
 
                     <article class="publication">
                         <span class="pub-year">2026</span>
                         <div class="pub-content">
-                            <h4 class="pub-title">Falsification of Cyber-Physical Systems as a Quantum Query Problem</h4>
+                            <h4 class="pub-title">Path Integral Control: A Review of Foundations, State of the Art, and New Frontiers</h4>
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
-                            <p class="pub-venue">Target: <em>IEEE Control Systems Letters</em></p>
+                            <p class="pub-venue">Review paper, target completion early 2027</p>
                         </div>
                     </article>
 
@@ -601,8 +609,8 @@
                         <ul class="timeline-description">
                             <li>Conducting research on cyber-physical security, deception in autonomous systems, and stochastic optimal control through path integral methods under the supervision of Prof. Takashi Tanaka.</li>
                             <li>Supported by the DARPA COMPASS and AFOSR Dynamical Systems and Control Theory programs from January to August 2026, and since September 2026 by a JST-funded project on event-triggered camera control and neuromorphic computing.</li>
-                            <li>Extending path integral control to partially observed and adversarial settings through Gaussian belief-space planning and controlled sensing, and demonstrating algorithms on the Purdue Unmanned Robotic Testbed (PURT).</li>
-                            <li>Developing quantum algorithms for sampling-based control and for the falsification of cyber-physical systems.</li>
+                            <li>Extending path integral control to partially observed and adversarial settings through Gaussian belief-space planning and controlled sensing, and demonstrating algorithms at the Purdue UAS Research and Test Facility (PURT).</li>
+                            <li>Developing quantum algorithms for sampling-based control, with experiments on IBM quantum hardware.</li>
                             <li>Prepared technical reports and briefing materials for DARPA COMPASS milestone deliverables.</li>
                             <li>Mentoring doctoral and master's students, contributing to research proposals, and helping organize technical workshops and campus research events.</li>
                         </ul>
