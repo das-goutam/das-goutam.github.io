@@ -548,6 +548,44 @@ a:hover {
     margin-top: 0.4rem;
 }
 
+/* Ongoing work, below the research cards */
+.ongoing {
+    margin-top: var(--space-xl);
+}
+
+.ongoing h3 {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: var(--space-md);
+}
+
+.ongoing-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--space-md) var(--space-lg);
+}
+
+.ongoing-list li {
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-sm);
+}
+
+.ongoing-list strong {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.ongoing-list span {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
 /* ========================================
    Publications Section
    ======================================== */
@@ -644,7 +682,7 @@ a:hover {
     max-width: 900px;
 }
 
-.news-list li {
+.news-list > li {
     display: grid;
     grid-template-columns: 90px 1fr;
     gap: var(--space-md);
@@ -652,7 +690,7 @@ a:hover {
     border-bottom: 1px solid var(--color-border-light);
 }
 
-.news-list li:last-child {
+.news-list > li:last-child {
     border-bottom: none;
 }
 
@@ -668,6 +706,45 @@ a:hover {
 .news-list p {
     font-size: 0.98rem;
     color: var(--color-text-muted);
+}
+
+.news-papers {
+    list-style: none;
+    margin-top: var(--space-xs);
+}
+
+.news-papers li {
+    position: relative;
+    padding: 0.25rem 0 0.25rem var(--space-md);
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+}
+
+.news-papers li::before {
+    content: '–';
+    position: absolute;
+    left: 0;
+    color: var(--color-accent);
+}
+
+/* Photo beside a news item */
+.news-list > li:has(> .news-photo) {
+    grid-template-columns: 90px 1fr 240px;
+    padding-bottom: var(--space-md);
+}
+
+.news-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: var(--shadow-md);
+}
+
+.news-photo figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--color-text-light);
 }
 
 /* ========================================
@@ -1107,9 +1184,15 @@ a:hover {
         gap: var(--space-xs);
     }
 
-    .news-list li {
+    .news-list > li,
+    .news-list > li:has(> .news-photo) {
         grid-template-columns: 1fr;
         gap: 0.2rem;
+    }
+
+    .news-photo {
+        max-width: 340px;
+        margin-top: var(--space-sm);
     }
     
     .section {

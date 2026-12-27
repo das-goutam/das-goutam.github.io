@@ -167,10 +167,30 @@
     <section id="news" class="section news">
         <div class="container">
             <h2 class="section-title">News</h2>
+            <!-- To add a photo to any news item, save it in images/news/ and paste a
+                 <figure class="news-photo"> block like the one below after the item's text. -->
             <ul class="news-list">
                 <li>
                     <span class="news-date">Dec 2026</span>
-                    <p>Ongoing work on a classically verified quantum sampler for constrained model predictive path integral control, with experiments on IBM quantum hardware and a <a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener">demo on GitHub</a>.</p>
+                    <div>
+                        <p>Attended the 65th IEEE Conference on Decision and Control (CDC) in Honolulu, Hawaii, and presented two papers on path integral control, both co-authored with Prof. Takashi Tanaka.</p>
+                        <ul class="news-papers">
+                            <li><a href="https://arxiv.org/abs/2604.13312" target="_blank" rel="noopener">Path Integral Control in Gaussian Belief Space for Partially Observed Systems</a></li>
+                            <li><a href="https://arxiv.org/abs/2607.23866" target="_blank" rel="noopener">Bound-Optimized Task Choice for Path Integral Control</a>, led by Rylie Anderson</li>
+                        </ul>
+                    </div>
+                    <figure class="news-photo">
+                        <a href="images/news/cdc-2026-honolulu.jpg" target="_blank" rel="noopener"><img src="images/news/cdc-2026-honolulu.jpg" alt="Goutam Das next to the CDC 2026 banner in Honolulu, Hawaii" width="1200" height="1500" loading="lazy"></a>
+                        <figcaption>At CDC 2026 in Honolulu, Hawaii</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <span class="news-date">Dec 2026</span>
+                    <p>Our tutorial session <em>Quantum Algorithms for Systems and Control</em>, co-organized with Prof. Takashi Tanaka, was accepted for the 2027 American Control Conference in Philadelphia. The other speakers are J. Berberich, A. P. Aguiar, K. Ohki, and M. Casanova.</p>
+                </li>
+                <li>
+                    <span class="news-date">Dec 2026</span>
+                    <p><em>Guarding a Translating Target with a Defender Patrolling its Perimeter</em>, with M. Dorothy, Z. I. Bell, and D. Shishika, was accepted for publication in Dynamic Games and Applications. The paper extends our ACC 2022 work and is available on <a href="https://arxiv.org/abs/2209.09318" target="_blank" rel="noopener">arXiv</a>.</p>
                 </li>
                 <li>
                     <span class="news-date">Nov 2026</span>
@@ -181,16 +201,8 @@
                     <p><em>Distributed Regenerative Resource Allocation with Exact Centralized Optimality</em>, with R. Kumar and N. Yao, was accepted to the IEEE Control Systems Letters.</p>
                 </li>
                 <li>
-                    <span class="news-date">Nov 2026</span>
-                    <p>Started writing a review paper on path integral control with Prof. Takashi Tanaka, covering its history, derivations, state-of-the-art methods, and new directions such as quantum algorithms and encrypted control.</p>
-                </li>
-                <li>
                     <span class="news-date">Oct 2026</span>
                     <p>Co-organizing, with Prof. Takashi Tanaka, a tutorial session on quantum algorithms for systems and control proposed for the 2027 American Control Conference.</p>
-                </li>
-                <li>
-                    <span class="news-date">Oct 2026</span>
-                    <p>Began developing data-driven upper and lower bounds on the rate-distortion function for sequential data such as video, within the JST project on event-triggered camera control and neuromorphic computing.</p>
                 </li>
                 <li>
                     <span class="news-date">Oct 2026</span>
@@ -301,6 +313,7 @@
                                     <a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener" aria-label="Demo code for the verified quantum sampler">Demo</a>
                                 </span>
                             </p>
+                            <p class="status-line"><em>Tutorial session: accepted for ACC 2027</em></p>
                         </div>
                     </div>
                 </article>
@@ -327,7 +340,13 @@
                         </div>
                         <div class="project-status project-status-stack">
                             <p class="status-line"><em>Published: IEEE CDC 2024, ACC 2024 (two papers), ACC 2022</em></p>
-                            <p class="status-line"><em>Assignment switching: manuscript in preparation</em></p>
+                            <p class="status-line"><em>Accepted: Dynamic Games and Applications, 2026</em></p>
+                            <p class="status-line">
+                                <em>Assignment switching: manuscript in preparation</em>
+                                <span class="status-links">
+                                    <a href="https://github.com/das-goutam/as3-pursuit-evasion" target="_blank" rel="noopener" aria-label="Simulation code for the assignment switching paper">Code</a>
+                                </span>
+                            </p>
                         </div>
                     </div>
                 </article>
@@ -381,6 +400,36 @@
                 </article>
 
             </div>
+
+            <div class="ongoing">
+                <h3>Ongoing Work</h3>
+                <ul class="ongoing-list">
+                    <li>
+                        <strong>Quantum Algorithms for Control</strong>
+                        <span>Testing a classically verified quantum sampler for constrained MPPI on IBM quantum hardware, and writing the tutorial paper for our ACC 2027 session.</span>
+                    </li>
+                    <li>
+                        <strong>Robust Path Integral Control</strong>
+                        <span>Developing path integral controllers that remain reliable when the model differs from the real vehicle, alongside a review article on path integral control with T. Tanaka.</span>
+                    </li>
+                    <li>
+                        <strong>Planning with Non-Gaussian Beliefs</strong>
+                        <span>Extending belief-space path integral control to non-Gaussian beliefs and to fixed sensors, with R. Anderson and T. Tanaka.</span>
+                    </li>
+                    <li>
+                        <strong>Assignment Switching in Multi-Agent Games</strong>
+                        <span>Completing a journal paper on the singular surfaces that arise when pursuers switch assignments, with the <a href="https://github.com/das-goutam/as3-pursuit-evasion" target="_blank" rel="noopener">simulation code</a> now public.</span>
+                    </li>
+                    <li>
+                        <strong>Data-Driven Video Compression</strong>
+                        <span>Deriving data-driven upper and lower bounds on the rate-distortion function of video, within the JST project on event-triggered camera control.</span>
+                    </li>
+                    <li>
+                        <strong>Multi-Robot Experiments</strong>
+                        <span>Preparing to implement collaborative and adversarial multi-robot algorithms on robotic hardware.</span>
+                    </li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -398,8 +447,9 @@
                         <div class="pub-content">
                             <h4 class="pub-title">Model Predictive Path Integral Control as a Quantum Query Problem</h4>
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
-                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, 2026 (Early Access)</p>
+                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, vol. 10, pp. 2623–2628, 2026</p>
                             <p class="pub-links">
+                                <a href="https://doi.org/10.1109/LCSYS.2026.3750474" target="_blank" rel="noopener">DOI</a>
                                 <a href="https://arxiv.org/abs/2607.28851" target="_blank" rel="noopener">arXiv</a>
                                 <a href="https://github.com/das-goutam/mppi-quantum-query" target="_blank" rel="noopener">Code</a>
                             </p>
@@ -411,7 +461,21 @@
                         <div class="pub-content">
                             <h4 class="pub-title">Distributed Regenerative Resource Allocation with Exact Centralized Optimality</h4>
                             <p class="pub-authors">R. Kumar, <strong>G. Das</strong>, and N. Yao</p>
-                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, 2026</p>
+                            <p class="pub-venue"><em>IEEE Control Systems Letters (L-CSS)</em>, vol. 10, pp. 2701–2706, 2026</p>
+                            <p class="pub-links">
+                                <a href="https://doi.org/10.1109/LCSYS.2026.3757331" target="_blank" rel="noopener">DOI</a>
+                                <a href="https://arxiv.org/abs/2611.25490" target="_blank" rel="noopener">arXiv</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <span class="pub-year">2026</span>
+                        <div class="pub-content">
+                            <h4 class="pub-title">Guarding a Translating Target with a Defender Patrolling its Perimeter</h4>
+                            <p class="pub-authors"><strong>G. Das</strong>, M. Dorothy, Z. I. Bell, and D. Shishika</p>
+                            <p class="pub-venue"><em>Dynamic Games and Applications</em>, 2026 (accepted), extended version of the ACC 2022 paper</p>
+                            <p class="pub-links"><a href="https://arxiv.org/abs/2209.09318" target="_blank" rel="noopener">arXiv</a></p>
                         </div>
                     </article>
 
@@ -420,7 +484,7 @@
                         <div class="pub-content">
                             <h4 class="pub-title">Path Integral Control in Gaussian Belief Space for Partially Observed Systems</h4>
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
-                            <p class="pub-venue"><em>IEEE Conference on Decision and Control (CDC)</em>, 2026 (accepted)</p>
+                            <p class="pub-venue"><em>IEEE Conference on Decision and Control (CDC)</em>, Honolulu, HI, 2026</p>
                             <p class="pub-links"><a href="https://arxiv.org/abs/2604.13312" target="_blank" rel="noopener">arXiv</a></p>
                         </div>
                     </article>
@@ -430,7 +494,7 @@
                         <div class="pub-content">
                             <h4 class="pub-title">Bound-Optimized Task Choice for Path Integral Control</h4>
                             <p class="pub-authors">R. Anderson, <strong>G. Das</strong>, and T. Tanaka</p>
-                            <p class="pub-venue"><em>IEEE Conference on Decision and Control (CDC)</em>, 2026 (accepted)</p>
+                            <p class="pub-venue"><em>IEEE Conference on Decision and Control (CDC)</em>, Honolulu, HI, 2026</p>
                             <p class="pub-links"><a href="https://arxiv.org/abs/2607.23866" target="_blank" rel="noopener">arXiv</a></p>
                         </div>
                     </article>
@@ -515,16 +579,6 @@
                             <p class="pub-venue"><em>American Control Conference (ACC)</em>, 2027 (under review)</p>
                         </div>
                     </article>
-
-                    <article class="publication">
-                        <span class="pub-year">2026</span>
-                        <div class="pub-content">
-                            <h4 class="pub-title">Guarding a Non-Maneuverable Translating Line with an Attached Defender</h4>
-                            <p class="pub-authors"><strong>G. Das</strong>, M. Dorothy, Z. I. Bell, and D. Shishika</p>
-                            <p class="pub-venue"><em>Dynamic Games and Applications</em> (under review), extended version of the ACC 2022 paper</p>
-                            <p class="pub-links"><a href="https://arxiv.org/abs/2209.09318" target="_blank" rel="noopener">arXiv</a></p>
-                        </div>
-                    </article>
                 </div>
 
                 <div class="pub-category">
@@ -536,6 +590,7 @@
                             <h4 class="pub-title">Dynamic Assignment Switching and Singular Surfaces in Multi-Agent Pursuit-Evasion Games</h4>
                             <p class="pub-authors"><strong>G. Das</strong>, Y. Lee, A. Von Moll, D. Maity, M. Dorothy, E. Bakolas, and D. Shishika</p>
                             <p class="pub-venue">Target: <em>IEEE Transactions on Automatic Control</em></p>
+                            <p class="pub-links"><a href="https://github.com/das-goutam/as3-pursuit-evasion" target="_blank" rel="noopener">Code</a></p>
                         </div>
                     </article>
 
@@ -546,6 +601,15 @@
                             <p class="pub-authors"><strong>G. Das</strong> and T. Tanaka</p>
                             <p class="pub-venue">With experiments on IBM quantum hardware</p>
                             <p class="pub-links"><a href="https://github.com/das-goutam/quantum_mppi_demo" target="_blank" rel="noopener">Demo</a></p>
+                        </div>
+                    </article>
+
+                    <article class="publication">
+                        <span class="pub-year">2026</span>
+                        <div class="pub-content">
+                            <h4 class="pub-title">Quantum Algorithms for Systems and Control</h4>
+                            <p class="pub-authors"><strong>G. Das</strong>, T. Tanaka, and co-authors</p>
+                            <p class="pub-venue">Tutorial paper for our accepted session at the <em>American Control Conference (ACC)</em>, Philadelphia, PA, 2027</p>
                         </div>
                     </article>
 
@@ -744,6 +808,14 @@
                     <h3>Talks and Presentations</h3>
                     <ul class="awards-list">
                         <li>
+                            <strong>Path Integral Control in Gaussian Belief Space for Partially Observed Systems</strong>
+                            <span>IEEE Conference on Decision and Control, Honolulu, HI, Dec 2026</span>
+                        </li>
+                        <li>
+                            <strong>Bound-Optimized Task Choice for Path Integral Control</strong>
+                            <span>IEEE Conference on Decision and Control, Honolulu, HI, Dec 2026, presented for first author R. Anderson</span>
+                        </li>
+                        <li>
                             <strong>Quantum Query Complexity of Model Predictive Path Integral Control</strong>
                             <span>Invited talk, Minisymposium on Computational Mathematics for Time-Varying Systems and Control, SIAM Great Lakes Section Annual Meeting, Purdue University, Sep 2026</span>
                         </li>
@@ -784,6 +856,10 @@
                         <li>
                             <strong>Technical Committee Member</strong>
                             <span>IEEE Systems, Man, and Cybernetics Society Technical Committee on Cybernetics for Cyber-Physical Systems (2026–present)</span>
+                        </li>
+                        <li>
+                            <strong>Tutorial Session Co-Organizer and Speaker</strong>
+                            <span>Quantum Algorithms for Systems and Control, American Control Conference, Philadelphia, PA, Jul 2027</span>
                         </li>
                         <li>
                             <strong>Journal Reviewer</strong>
@@ -895,7 +971,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Goutam Das. Last updated October 2026.</p>
+            <p>&copy; 2026 Goutam Das. Last updated December 2026.</p>
         </div>
     </footer>
 
